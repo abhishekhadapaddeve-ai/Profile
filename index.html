@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Abhishek Hadapad — Computer Science and Engineering Student from Belagavi, Karnataka.">
+  <meta property="og:title" content="Abhishek Hadapad — Profile">
+  <meta property="og:description" content="Computer Science and Engineering Student, Belagavi, Karnataka.">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230f172a'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='system-ui,sans-serif' font-weight='700' font-size='26' fill='%23ffffff'%3EAH%3C/text%3E%3C/svg%3E">
+  <title>Abhishek Hadapad</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('theme');
+        var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+        var theme = saved === 'light' || saved === 'dark' ? saved : (prefersDark ? 'dark' : 'light');
+        document.documentElement.setAttribute('data-theme', theme);
+      } catch (e) {
+        document.documentElement.setAttribute('data-theme', 'light');
+      }
+    })();
+  </script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient-bg" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+    <div class="header-inner">
+      <a href="#hero" class="brand">Abhishek Hadapad</a>
+
+      <nav class="site-nav" aria-label="Primary Navigation">
+        <a href="#hero" class="nav-link is-active" data-nav="hero">Home</a>
+        <a href="#bio-data" class="nav-link" data-nav="bio-data">Bio Data</a>
+        <button
+          type="button"
+          id="theme-toggle"
+          class="theme-toggle"
+          aria-label="Toggle dark or light theme"
+          title="Toggle theme"
+        >
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+          <span class="theme-label">Dark</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="hero" class="hero-section" aria-labelledby="hero-name">
+      <div class="container hero-layout">
+        <div class="avatar-frame">
+          <div class="avatar-circle">
+            <img
+              src="photo.jpg"
+              alt="Abhishek Hadapad"
+              class="hero-photo"
+            >
+          </div>
+        </div>
+
+        <div class="hero-content">
+          <h1 id="hero-name" class="hero-name">Abhishek Hadapad</h1>
+
+          <p class="hero-subtitle" aria-label="Computer Science and Engineering Student">
+            <span id="typed-title" data-text="Computer Science and Engineering Student">Computer Science and Engineering Student</span><span class="typing-cursor" aria-hidden="true"></span>
+          </p>
+
+          <p class="hero-location">
+            <svg class="icon-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+              <circle cx="12" cy="10" r="3"></circle>
+            </svg>
+            <span>Belagavi, Karnataka</span>
+          </p>
+
+          <div class="hero-actions">
+            <a
+              href="resume.pdf"
+              class="btn-primary"
+              id="view-resume-btn"
+              aria-haspopup="dialog"
+              aria-controls="resume-modal"
+            >
+              <svg class="icon-doc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                <polyline points="14 2 14 8 20 8"></polyline>
+                <line x1="16" y1="13" x2="8" y2="13"></line>
+                <line x1="16" y1="17" x2="8" y2="17"></line>
+              </svg>
+              <span>View Resume</span>
+            </a>
+
+            <a href="#bio-data" class="btn-secondary">
+              <span>Bio Data</span>
+              <svg class="icon-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="12" y1="5" x2="12" y2="19"></line>
+                <polyline points="19 12 12 19 5 12"></polyline>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="bio-data" class="bio-section" aria-labelledby="bio-heading">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="bio-heading" class="section-title">Bio Data</h2>
+          <div class="section-rule" aria-hidden="true"></div>
+          <button type="button" id="print-profile-btn" class="btn-subtle" title="Print profile">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="6 9 6 2 18 2 18 9"></polyline>
+              <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path>
+              <rect x="6" y="14" width="12" height="8"></rect>
+            </svg>
+            <span>Print</span>
+          </button>
+        </div>
+
+        <dl class="bio-card">
+          <div class="bio-row reveal-row">
+            <dt class="bio-label">Name</dt>
+            <dd class="bio-value">Abhishek Hadapad</dd>
+          </div>
+
+          <div class="bio-row reveal-row">
+            <dt class="bio-label">Date of Birth</dt>
+            <dd class="bio-value">29/10/2006</dd>
+          </div>
+
+          <div class="bio-row reveal-row">
+            <dt class="bio-label">Email</dt>
+            <dd class="bio-value bio-value-actions">
+              <a href="mailto:abhishek.hadapad.deve@gmail.com" class="bio-link">
+                abhishek.hadapad.deve@gmail.com
+              </a>
+              <button
+                type="button"
+                class="copy-btn"
+                data-copy="abhishek.hadapad.deve@gmail.com"
+                aria-label="Copy email address"
+                title="Copy email"
+              >
+                <svg class="icon-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                </svg>
+                <svg class="icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+                <span class="copy-text">Copy</span>
+              </button>
+            </dd>
+          </div>
+
+          <div class="bio-row reveal-row">
+            <dt class="bio-label">LinkedIn</dt>
+            <dd class="bio-value bio-value-actions">
+              <a
+                href="https://linkedin.com/in/abhishek-hadapad-88202040b"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="bio-link"
+              >
+                <span>https://linkedin.com/in/abhishek-hadapad-88202040b</span>
+                <svg class="icon-external" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                  <polyline points="15 3 21 3 21 9"></polyline>
+                  <line x1="10" y1="14" x2="21" y2="3"></line>
+                </svg>
+              </a>
+              <button
+                type="button"
+                class="copy-btn"
+                data-copy="https://linkedin.com/in/abhishek-hadapad-88202040b"
+                aria-label="Copy LinkedIn URL"
+                title="Copy LinkedIn URL"
+              >
+                <svg class="icon-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                </svg>
+                <svg class="icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+                <span class="copy-text">Copy</span>
+              </button>
+            </dd>
+          </div>
+
+          <div class="bio-row reveal-row">
+            <dt class="bio-label">Course</dt>
+            <dd class="bio-value">B.E. Computer Science and Engineering (2024 - 2028)</dd>
+          </div>
+
+          <div class="bio-row reveal-row">
+            <dt class="bio-label">University</dt>
+            <dd class="bio-value">Visvesvaraya Technological University</dd>
+          </div>
+
+          <div class="bio-row reveal-row">
+            <dt class="bio-label">Location</dt>
+            <dd class="bio-value">Belagavi, Karnataka</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+  </main>
+
+  <!-- Resume Viewer Modal -->
+  <div
+    id="resume-modal"
+    class="resume-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="resume-modal-title"
+    hidden
+  >
+    <div class="resume-modal-backdrop" data-close-resume></div>
+    <div class="resume-modal-panel">
+      <div class="resume-modal-bar">
+        <button
+          type="button"
+          id="back-to-profile-btn"
+          class="btn-secondary btn-compact"
+          data-close-resume
+        >
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="19" y1="12" x2="5" y2="12"></line>
+            <polyline points="12 19 5 12 12 5"></polyline>
+          </svg>
+          <span>Back to Profile</span>
+        </button>
+
+        <h2 id="resume-modal-title" class="resume-modal-title">Resume — Abhishek Hadapad</h2>
+
+        <div class="resume-modal-actions">
+          <a
+            href="resume.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn-secondary btn-compact"
+            title="Open PDF in a new tab"
+          >
+            <span>Open Tab</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+              <polyline points="15 3 21 3 21 9"></polyline>
+              <line x1="10" y1="14" x2="21" y2="3"></line>
+            </svg>
+          </a>
+
+          <a
+            href="resume.pdf"
+            download="Abhishek_Hadapad_Resume.pdf"
+            id="download-resume-btn"
+            class="btn-primary btn-compact"
+          >
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+              <polyline points="7 10 12 15 17 10"></polyline>
+              <line x1="12" y1="15" x2="12" y2="3"></line>
+            </svg>
+            <span>Download Resume</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="resume-frame-wrap">
+        <iframe
+          id="resume-iframe"
+          class="resume-iframe"
+          title="Resume of Abhishek Hadapad"
+        ></iframe>
+      </div>
+    </div>
+  </div>
+
+  <div id="status-toast" class="status-toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
